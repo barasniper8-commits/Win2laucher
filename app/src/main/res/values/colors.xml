@@ -1,6 +1,2 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <color name="ic_bg">#0078D4</color>
-    <color name="text_white">#FFFFFF</color>
-    <color name="text_dim">#B0B0B0</color>
-</resources>
+<color name="text_dark">#1B1B1B</color>
+<color name="text_gray">#5F5F5F</color>
