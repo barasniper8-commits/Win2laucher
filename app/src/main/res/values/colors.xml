@@ -1,2 +1,5 @@
-<color name="text_dark">#1B1B1B</color>
-<color name="text_gray">#5F5F5F</color>
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="taskbar">#EBF3F3F3</color>
+    <color name="text_dark">#1A1A1A</color>
+</resources>
